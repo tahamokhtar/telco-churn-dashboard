@@ -1,0 +1,8 @@
+# Power BI local files
+*.pbix~
+.pbi/
+**/.pbi/localSettings.json
+
+# OS files
+.DS_Store
+Thumbs.db
